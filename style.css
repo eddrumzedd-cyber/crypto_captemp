@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.nav-links{
+background-color: black;
+
+}
+.any{
+color: aliceblue;
+}
+.class{
+text-align: center;
+background-color: black;
+}
+.class h1{
+    color: rgb(96, 179, 147);
+}
+.Coffee{
+padding: 10px;
+background-color: rgb(96, 179, 147);
+margin: 3%;
+max-width: 300px;
+border-radius: 10px;
+
+}
